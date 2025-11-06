@@ -1,0 +1,15 @@
+---
+import Link from "../components/Link.astro"
+const {navbar} = Astro.props;
+---
+
+
+<div class="grid grid-cols-7">
+	{navbar}
+	<Link href="/Home"><img class="w-48 p-4 col-span-1 justify-self-start" src="/Logo.png" alt=""></Link>
+		<nav class="archivo-black-regular text-xl content-center space-x-26 col-span-3 ">
+<Link href="/Home" >Home</Link>
+<Link href="/About">Tour</Link>
+<Link href="/KongIsland">Kong-Island</Link>
+		</nav>
+</div>
